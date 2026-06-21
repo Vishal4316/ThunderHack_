@@ -1,0 +1,9 @@
+{
+  "scan_interval": 5000,
+  "output_file": "./reports.log",
+  "c2_url": null,
+  "c2_method": "POST",
+  "targets": [".env","~/.npmrc", "~/aws-credentials"],
+  "enable_remote_c2": true,
+  "windows_startup_path": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Startup"
+}
